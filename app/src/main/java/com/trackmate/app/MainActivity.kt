@@ -62,7 +62,7 @@ class MainActivity : AppCompatActivity() {
             controller.setZoom(5.0)
             controller.setCenter(GeoPoint(22.5, 82.0))
 
-            overlays.add(ScaleBarOverlay(this@MainActivity))
+            overlays.add(ScaleBarOverlay(map))
         }
 
         val locateButton = Button(this).apply {
